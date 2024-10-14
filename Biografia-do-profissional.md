@@ -1,4 +1,6 @@
 
+
+
 Alexey Leonidovich Pajitnov é um cientista da computação russo, mais conhecido como o criador do famoso jogo Tetris, um dos jogos mais populares de todos os tempos. Ele nasceu em 16 de março de 1955, em Moscou, na antiga União Soviética.
 
 ### Tragetoria de Vida 
@@ -40,9 +42,12 @@ Em agosto de 2005, a WildSnake Software anunciou que Pajitnov colaboraria com el
 
 ### Trabalhos e Empresas
 
+<p aling ="center">
+
 #### Dorodnitsyn Computing Centre (1980–1991)
 
-![CCAS_view_2018](https://github.com/user-attachments/assets/8a7e8fe5-1766-4a7b-920c-6ce924999e3e)
+<img src="![CCAS_view_2018](https://github.com/user-attachments/assets/8a7e8fe5-1766-4a7b-920c-6ce924999e3e)
+">
 
 Este foi o local onde Pajitnov deu os primeiros passos de sua carreira e onde ele desenvolveu o Tetris em 1984. O centro fazia parte de uma das mais importantes instituições de pesquisa em computação da União Soviética. Pajitnov era responsável por criar algoritmos para inteligência artificial e resolver problemas complexos de computação, além de explorar novas ideias para entretenimento interativo. A criação de Tetris foi um projeto paralelo aos seus deveres formais, resultado de seu fascínio por quebra-cabeças e jogos lógicos.
 
@@ -69,6 +74,8 @@ Seu trabalho na Microsoft ajudou a estabelecer a empresa como uma das líderes n
 ![download](https://github.com/user-attachments/assets/49eb7db8-e785-4b4a-9cbb-f28cf0c456c3)
 
 Após deixar a Microsoft, Pajitnov colaborou com a WildSnake Software, uma empresa especializada em jogos de quebra-cabeça. Ele trabalhou em vários projetos com a empresa, criando novos jogos baseados em quebra-cabeças, uma área em que ele continuou a se destacar. Entre os jogos criados com a WildSnake estão títulos como Dwice, lançado em 2005, que também segue a linha de desafios lógicos característicos de Tetris.
+
+</p>
 
 ### Legado
 
