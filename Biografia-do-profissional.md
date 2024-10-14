@@ -82,3 +82,15 @@ Em 1996, a GameSpot o classificou como o quarto desenvolvedor de jogos de comput
 Em junho de 2009, recebeu o prêmio honorário no LARA - Der Deutsche Games Award, realizado em Colônia, Alemanha. Em 2012, a IGN incluiu Pajitnov em sua lista de "5 maravilhas de um sucesso da indústria de videogames", referindo-se a ele como "a maior maravilha de um sucesso no mundo dos videogames". Em 2015, ele foi homenageado com o prêmio Bizkaia no Fun & Serious Game Festival.
 
 Pajitnov foi interpretado pelo ator russo Nikita Yefremov no filme Tetris (2023), uma dramatização da batalha de licenciamento de Tetris no final dos anos 1980.
+
+## Outros jogos de Alexey Leonidovich Pajitnov
+
+- Welltris(1989) Welltris é um jogo de quebra-cabeça, desenvolvido pela Doca e licenciado para a Bullet-Proof Software. É um jogo oficial da série Tetris. Adaptações foram feitas pela Sphere, Inc., paraSpectrum HoloByte, e pela Infogrames. Foi lançado parasistemas operacionais compatíveis com MS-DOS em 1989. Ports para, Amiga, Amstrad CPC, e Atari ST seguiram em 1990, depois ZX Spectrum e Commodore 64 em 1991.
+
+- Hatris(1990) Hatris joga de forma semelhante ao Tetris anterior de Pajitnov , em que os objetos do jogo que caem do topo da tela devem ser organizados em padrões específicos para ganhar pontos e manter a área de jogo limpa. Em Hatris , chapéus de estilos diferentes caem do topo da tela e se acumulam na parte inferior. Para eliminar chapéus da área de jogo, cinco chapéus de estilo idêntico devem ser empilhados. Chapéus de estilos diferentes empilham-se de forma diferente.
+
+- Palavras tris(1991) O objetivo do jogo é construir palavras de três letras ou mais usando as peças que caem do topo da área de jogo. As palavras podem ser construídas horizontalmente ou verticalmente, e várias palavras podem se sobrepor. Se o jogador conseguir construir a palavra mágica no topo da tela, o poço será limpo de todas as peças e o jogador receberá um grande bônus.
+
+- Tetrisphere(1995) Tetrisphere é uma variante do Tetris em que várias formas são deslocadas através de uma grade tridimensional envolvida que lembra uma esfera e posteriormente destruídas. O objetivo do jogo varia dependendo do modo, mas geralmente envolve a remoção de camadas de formas para atingir o núcleo do campo de jogo. Apesar da publicidade doméstica limitada, Tetrisphere obteve vendas moderadamente boas e recebeu críticas favoráveis. Os críticos elogiaram a originalidade do jogo e a trilha sonora composta por Neil Voss.
+
+- Hexic(2003) Hexic é um videogame de quebra cabeça de combinação de peças de 2003 desenvolvido pela Carbonated Games para várias plataformas. Em Hexic, o jogador tenta girar peças hexagonais para criar certos padrões. O jogo está disponível para Windows, Xbox 360, Windows Phone e web. Muitos clones estão disponíveis para Android e iOS. O jogo foi projetado por Alexey Pajitnov, mais conhecido como o criador do Tetris. Enquanto a maioria dos lançamentos anteriores do jogo foram desenvolvidos pela Carbonated Games, a versão mais recente lançada para Windows e Windows Phone é desenvolvida pela Other Ocean. O nome é uma junção das palavras "hectic" e "hexagon".
