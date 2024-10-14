@@ -1,6 +1,4 @@
 
-## Biografia do profissional
-
 Alexey Leonidovich Pajitnov é um cientista da computação russo, mais conhecido como o criador do famoso jogo Tetris, um dos jogos mais populares de todos os tempos. Ele nasceu em 16 de março de 1955, em Moscou, na antiga União Soviética.
 
 ### Tragetoria de Vida 
