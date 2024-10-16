@@ -106,3 +106,5 @@ Tetrisphere é uma variante tridimensional do Tetris, onde as formas são manipu
 Hexic é um jogo de quebra-cabeça de combinação de peças, lançado em 2003 e desenvolvido pela Carbonated Games. Nele, o jogador tenta girar peças hexagonais para formar padrões específicos. O jogo está disponível para diversas plataformas, como Windows, Xbox 360, Windows Phone e web. Hexic foi projetado por Alexey Pajitnov e seu nome é a junção das palavras "hectic" (agitado) e "hexagon" (hexágono).
 
 ## Bibliografía 
+
+- https://br.ign.com/tetris-nintendo/126336/news/alexey-pajitnov-o-programador-russo-que-criou-tetris-demorou-10-anos-para-receber-por-seu-trabalho-e
