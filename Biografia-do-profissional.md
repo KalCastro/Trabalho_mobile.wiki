@@ -108,3 +108,5 @@ Hexic é um jogo de quebra-cabeça de combinação de peças, lançado em 2003 e
 ## Bibliografía 
 
 - https://br.ign.com/tetris-nintendo/126336/news/alexey-pajitnov-o-programador-russo-que-criou-tetris-demorou-10-anos-para-receber-por-seu-trabalho-e
+
+- https://www.gameblast.com.br/2015/03/alexey-pajitnov-pai-do-tetris-e-o.html?m=1
