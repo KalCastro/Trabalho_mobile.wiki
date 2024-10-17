@@ -111,4 +111,4 @@ Hexic é um jogo de quebra-cabeça de combinação de peças, lançado em 2003 e
 
 - .https://www.gameblast.com.br/2015/03/alexey-pajitnov-pai-do-tetris-e-o.html?m=1
 
-- Tetris-Filme 2023
+- Tetris - Filme 2023
