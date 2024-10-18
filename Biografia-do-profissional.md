@@ -93,7 +93,7 @@ Welltris é um jogo de quebra-cabeça desenvolvido pela Doca e licenciado para a
 
 Hatris segue uma jogabilidade semelhante ao Tetris, onde objetos caem do topo da tela e precisam ser organizados em padrões específicos. Em Hatris, chapéus de diferentes estilos caem e se acumulam na parte inferior. O objetivo é empilhar cinco chapéus idênticos para eliminá-los da área de jogo. Cada tipo de chapéu se empilha de maneira diferente, criando um desafio estratégico.
 
-### Palavras tris (1991)
+### Wordtris (1991)
 
 Neste jogo, o objetivo é formar palavras de três letras ou mais com as peças que caem do topo da tela. As palavras podem ser formadas tanto horizontalmente quanto verticalmente, e diferentes palavras podem se sobrepor. Se o jogador conseguir montar a "palavra mágica" exibida no topo da tela, todas as peças do poço serão removidas, e o jogador receberá um grande bônus.
 
