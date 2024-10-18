@@ -7,7 +7,7 @@ Alexey Leonidovich Pajitnov é um cientista da computação russo, mais conhecid
 
 Pajitnov nasceu de pais soviéticos, ambos escritores, seu pai era um crítico de arte, sua mãe era uma jornalista que escrevia para jornais e uma revista de cinema. Foi através de seus pais que Pajitnov ganhou exposição às artes, eventualmente desenvolvendo uma paixão pelo cinema. Ele acompanhou sua mãe em muitas exibições de filmes, incluindo o Festival de Cinema de Moscou. Pajitnov também tinha inclinação matemática, gostando de quebra-cabeças e resolução de problemas.
 
-Em 1967, quando ele tinha 11 anos, os pais de Pajitnov se divorciaram. Por vários anos, ele viveu com sua mãe em um apartamento de um quarto de propriedade do estado. Os dois finalmente conseguiram se mudar para um apartamento particular na 49 Gertsen Street, quando Pajitnov tinha 17 anos. Mais tarde, ele passou a estudar matemática aplicada no Instituto de Aviação de Moscou .
+Em 1967, quando ele tinha 11 anos, os pais de Pajitnov se divorciaram. Por vários anos, ele viveu com sua mãe em um apartamento de um quarto de propriedade do estado. Os dois finalmente conseguiram se mudar para um apartamento particular na 49 Gertsen Street, quando Pa dejitnov tinha 17 anos. Mais tarde, ele passou a estudar matemática aplicada no Instituto de Aviação de Moscou .
 
 ## Vida Profissional
 
@@ -107,8 +107,8 @@ Hexic é um jogo de quebra-cabeça de combinação de peças, lançado em 2003 e
 
 ## Bibliografía 
 
-- https://br.ign.com/tetris-nintendo/126336/news/alexey-pajitnov-o-programador-russo-que-criou-tetris-demorou-10-anos-para-receber-por-seu-trabalho-e
+- [IGN](https://br.ign.com/tetris-nintendo/126336/news/alexey-pajitnov-o-programador-russo-que-criou-tetris-demorou-10-anos-para-receber-por-seu-trabalho-e)
 
-- .https://www.gameblast.com.br/2015/03/alexey-pajitnov-pai-do-tetris-e-o.html?m=1
+- [GameBlast](https://www.gameblast.com.br/2015/03/alexey-pajitnov-pai-do-tetris-e-o.html?m=1)
 
 - [Tetris - Filme 2023](https://m.youtube.com/watch?time_continue=1&v=loCVDF9Fu4g&embeds_referring_euri=https%3A%2F%2Fwww.google.com%2F&embeds_referring_origin=https%3A%2F%2Fwww.google.com&source_ve_path=MjM4NTE)
