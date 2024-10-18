@@ -33,7 +33,7 @@ Pajitnov também criou uma sequência de Tetris chamada Welltris, que manteve o 
 
 ![its-𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥-𝐕𝐢𝐝𝐞𝐨-𝐆𝐚𝐦𝐞-𝐃𝐚𝐲-and-we-celebrate-with-a-repost-v0-9g6QxdnSjBXorUHSOmtf-9DpWzyy805k_X2g3ATKWLs](https://github.com/user-attachments/assets/08e5f2c0-90fa-4b94-83bf-f2d428f357cb)
 
-Alexey Pajitnov tinha um filho, Dmitri Pajitnov, estudante de medicina na Universidade St. George, fã de esqui e esportes na neve. Ele morreu em um acidente de esqui no Monte Rainier em 2017 e foi sepultado no cemitério Calvary, em Seattle.
+
 
 ## Migração para os Estados Unidos e Trabalhos Posteriores
 
