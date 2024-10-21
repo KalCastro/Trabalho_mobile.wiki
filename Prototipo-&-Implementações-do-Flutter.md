@@ -1,4 +1,4 @@
-# Protipo Do Aplicativo
+## Protipo Do Aplicativo
 ### Tela Inicial
 ![](https://github.com/user-attachments/assets/f316568e-6e7e-4f28-a783-b88ac8af7f9c)
 
@@ -14,14 +14,10 @@ Esta tela falara sobre sua vida pessoal
 
 Sobre o primeiro jogo tetris
 
-### Tela De Alguns Jogos
+### Tela de Outros Jogos
 ![](https://github.com/user-attachments/assets/666a731a-1627-4d9b-8033-9010b3bbcda0) 
 
-Outros jogos de Alexey, uma breve apresentação deles
-### Tela De Galeria
-![](https://github.com/user-attachments/assets/d8b48902-2c58-4c14-b262-2af5376de18e)
-
-Algumas imagens dos jogos "gameplay"
+Outros jogos de Alexey, uma breve apresentação deles e Algumas imagens dos jogos "gameplay"
 
 ### Tela De Gameplay
 ![](https://github.com/user-attachments/assets/aa26ae3a-666f-4cbc-a710-d33373d6e4b4)
