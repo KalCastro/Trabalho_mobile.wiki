@@ -12,14 +12,10 @@ Esta tela falara sobre sua vida pessoal
 ### Tela Do Gameboy
 ![](https://github.com/user-attachments/assets/84905a5d-7dd7-49d5-826c-87cad26fd12e)
 
-Sobre o primeiro jogo tetris
+Sobre o primeiro jogo tetris e Terá um video do jogo  
 
 ### Tela de Outros Jogos
 ![](https://github.com/user-attachments/assets/666a731a-1627-4d9b-8033-9010b3bbcda0) 
 
 Outros jogos de Alexey, uma breve apresentação deles e Algumas imagens dos jogos "gameplay"
 
-### Tela De Gameplay
-![](https://github.com/user-attachments/assets/aa26ae3a-666f-4cbc-a710-d33373d6e4b4)
-
-Terá um video do jogo  
