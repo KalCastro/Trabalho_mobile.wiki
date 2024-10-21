@@ -9,16 +9,6 @@ Essa tela fara entrar nas proximas telas
 
 Esta tela falara sobre sua vida pessoal
 
-### Tela Da Lore Do Jogo
-![](https://github.com/user-attachments/assets/6450420b-be61-4de1-aff6-e5ba381758bc)
-
-Essa parte fala sobre a trajetória do jogo
-
-### Tela Do Filme
-![](https://github.com/user-attachments/assets/c4cd39ea-4066-4e41-aa7a-f54bceb04a0f)
-
-Comentara sobre o filme 
-
 ### Tela Do Gameboy
 ![](https://github.com/user-attachments/assets/84905a5d-7dd7-49d5-826c-87cad26fd12e)
 
