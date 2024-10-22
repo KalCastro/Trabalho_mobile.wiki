@@ -13,6 +13,8 @@ Essa tela fara entrar nas proximas telas
 - [ElevatedButton](https://api.flutter.dev/flutter/material/ElevatedButton-class.html)
 - [SlideTransition](https://api.flutter.dev/flutter/widgets/SlideTransition-class.html?_gl=1*a6bber*_ga*MTAyMTk5MjE0Ni4xNzI5NTA2MzU5*_ga_04YGWK0175*MTcyOTUxMDAwNS4yLjEuMTcyOTUxMDkyOC4wLjAuMA)
 
+### Explicação
+
 ### Tela De Biografia
 ![](https://github.com/user-attachments/assets/58313f9c-c492-4da0-ae7e-1d44f2d761a4)
 Esta tela falara sobre sua vida pessoal
