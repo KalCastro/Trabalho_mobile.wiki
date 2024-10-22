@@ -28,6 +28,8 @@ Esta tela falara sobre sua vida pessoal
 - [SlideTransition](https://api.flutter.dev/flutter/widgets/SlideTransition-class.html?_gl=1*a6bber*_ga*MTAyMTk5MjE0Ni4xNzI5NTA2MzU5*_ga_04YGWK0175*MTcyOTUxMDAwNS4yLjEuMTcyOTUxMDkyOC4wLjAuMA)
 - [Class RichText](https://api.flutter.dev/flutter/widgets/RichText-class.html?_gl=1*1g4ctmv*_ga*MTAyMTk5MjE0Ni4xNzI5NTA2MzU5*_ga_04YGWK0175*MTcyOTUxMDAwNS4yLjEuMTcyOTUxMjA5Ny4wLjAuMA..)
 
+### Explicação
+
 ### Tela Do Gameboy
 ![](https://github.com/user-attachments/assets/84905a5d-7dd7-49d5-826c-87cad26fd12e)
 Sobre o primeiro jogo tetris e Terá um video do jogo  
@@ -40,6 +42,7 @@ Sobre o primeiro jogo tetris e Terá um video do jogo
 - [ElevatedButton](https://api.flutter.dev/flutter/material/ElevatedButton-class.html)
 - [SlideTransition](https://api.flutter.dev/flutter/widgets/SlideTransition-class.html?_gl=1*a6bber*_ga*MTAyMTk5MjE0Ni4xNzI5NTA2MzU5*_ga_04YGWK0175*MTcyOTUxMDAwNS4yLjEuMTcyOTUxMDkyOC4wLjAuMA)
 
+### Explicação
 
 ### Tela de Outros Jogos
 ![](https://github.com/user-attachments/assets/666a731a-1627-4d9b-8033-9010b3bbcda0) 
@@ -54,3 +57,4 @@ Outros jogos de Alexey, uma breve apresentação deles e Algumas imagens dos jog
 - [SlideTransition](https://api.flutter.dev/flutter/widgets/SlideTransition-class.html?_gl=1*a6bber*_ga*MTAyMTk5MjE0Ni4xNzI5NTA2MzU5*_ga_04YGWK0175*MTcyOTUxMDAwNS4yLjEuMTcyOTUxMDkyOC4wLjAuMA)
 - [Class RichText](https://api.flutter.dev/flutter/widgets/RichText-class.html?_gl=1*1g4ctmv*_ga*MTAyMTk5MjE0Ni4xNzI5NTA2MzU5*_ga_04YGWK0175*MTcyOTUxMDAwNS4yLjEuMTcyOTUxMjA5Ny4wLjAuMA..)
 
+### Explicação
