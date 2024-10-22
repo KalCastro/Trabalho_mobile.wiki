@@ -1,6 +1,7 @@
 ## Protipo Do Aplicativo
 ### Tela Inicial
-![](https://github.com/user-attachments/assets/f316568e-6e7e-4f28-a783-b88ac8af7f9c)
+
+![1](https://github.com/user-attachments/assets/29e748ba-bcc1-4a29-a6ff-5df42d4a9230)
 
 Essa tela fara entrar nas proximas telas
 
