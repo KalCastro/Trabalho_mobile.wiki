@@ -2,8 +2,12 @@
 
 ### Tela Inicial
 ![1](https://github.com/user-attachments/assets/29e748ba-bcc1-4a29-a6ff-5df42d4a9230)
-
 Essa tela fara entrar nas proximas telas
+
+#### Widgets Utilizados
+
+
+
 
 ### Tela De Biografia
 ![](https://github.com/user-attachments/assets/58313f9c-c492-4da0-ae7e-1d44f2d761a4)
