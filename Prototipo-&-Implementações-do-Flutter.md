@@ -5,7 +5,7 @@
 ![1](https://github.com/user-attachments/assets/29e748ba-bcc1-4a29-a6ff-5df42d4a9230)
 Essa tela fara entrar nas proximas telas
 
-#### Widgets Utilizados
+### Widgets Utilizados
 
 - [Image](https://api.flutter.dev/flutter/widgets/Image-class.html)
 - [AppBar](https://api.flutter.dev/flutter/material/AppBar-class.html)
@@ -17,7 +17,7 @@ Essa tela fara entrar nas proximas telas
 ![](https://github.com/user-attachments/assets/58313f9c-c492-4da0-ae7e-1d44f2d761a4)
 Esta tela falara sobre sua vida pessoal
 
-#### Widgets Utilizados
+### Widgets Utilizados
 
 - [Image](https://api.flutter.dev/flutter/widgets/Image-class.html)
 - [AppBar](https://api.flutter.dev/flutter/material/AppBar-class.html)
@@ -30,7 +30,7 @@ Esta tela falara sobre sua vida pessoal
 ![](https://github.com/user-attachments/assets/84905a5d-7dd7-49d5-826c-87cad26fd12e)
 Sobre o primeiro jogo tetris e Terá um video do jogo  
 
-#### Widgets Utilizados
+### Widgets Utilizados
 
 - [Image](https://api.flutter.dev/flutter/widgets/Image-class.html)
 - [AppBar](https://api.flutter.dev/flutter/material/AppBar-class.html)
@@ -43,7 +43,7 @@ Sobre o primeiro jogo tetris e Terá um video do jogo
 ![](https://github.com/user-attachments/assets/666a731a-1627-4d9b-8033-9010b3bbcda0) 
 Outros jogos de Alexey, uma breve apresentação deles e Algumas imagens dos jogos "gameplay"
 
-#### Widgets Utilizados
+### Widgets Utilizados
 
 - [Image](https://api.flutter.dev/flutter/widgets/Image-class.html)
 - [AppBar](https://api.flutter.dev/flutter/material/AppBar-class.html)
