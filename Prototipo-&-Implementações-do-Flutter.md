@@ -24,6 +24,7 @@ Esta tela falara sobre sua vida pessoal
 - [Text](https://api.flutter.dev/flutter/widgets/Text-class.html)
 - [ElevatedButton](https://api.flutter.dev/flutter/material/ElevatedButton-class.html)
 - [SlideTransition](https://api.flutter.dev/flutter/widgets/SlideTransition-class.html?_gl=1*a6bber*_ga*MTAyMTk5MjE0Ni4xNzI5NTA2MzU5*_ga_04YGWK0175*MTcyOTUxMDAwNS4yLjEuMTcyOTUxMDkyOC4wLjAuMA)
+- [Class RichText](https://api.flutter.dev/flutter/widgets/RichText-class.html?_gl=1*1g4ctmv*_ga*MTAyMTk5MjE0Ni4xNzI5NTA2MzU5*_ga_04YGWK0175*MTcyOTUxMDAwNS4yLjEuMTcyOTUxMjA5Ny4wLjAuMA..)
 
 ### Tela Do Gameboy
 ![](https://github.com/user-attachments/assets/84905a5d-7dd7-49d5-826c-87cad26fd12e)
@@ -49,5 +50,5 @@ Outros jogos de Alexey, uma breve apresentação deles e Algumas imagens dos jog
 - [Text](https://api.flutter.dev/flutter/widgets/Text-class.html)
 - [ElevatedButton](https://api.flutter.dev/flutter/material/ElevatedButton-class.html)
 - [SlideTransition](https://api.flutter.dev/flutter/widgets/SlideTransition-class.html?_gl=1*a6bber*_ga*MTAyMTk5MjE0Ni4xNzI5NTA2MzU5*_ga_04YGWK0175*MTcyOTUxMDAwNS4yLjEuMTcyOTUxMDkyOC4wLjAuMA)
-
+- [Class RichText](https://api.flutter.dev/flutter/widgets/RichText-class.html?_gl=1*1g4ctmv*_ga*MTAyMTk5MjE0Ni4xNzI5NTA2MzU5*_ga_04YGWK0175*MTcyOTUxMDAwNS4yLjEuMTcyOTUxMjA5Ny4wLjAuMA..)
 
