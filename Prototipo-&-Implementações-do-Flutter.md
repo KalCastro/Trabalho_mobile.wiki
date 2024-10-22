@@ -7,6 +7,9 @@ Essa tela fara entrar nas proximas telas
 
 #### Widgets Utilizados
 
+- [Image](https://api.flutter.dev/flutter/widgets/Image-class.html)
+- [AppBar](https://api.flutter.dev/flutter/material/AppBar-class.html)
+- [Text](https://api.flutter.dev/flutter/widgets/Text-class.html)
 
 
 
