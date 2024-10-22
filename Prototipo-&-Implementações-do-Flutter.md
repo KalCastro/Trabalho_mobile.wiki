@@ -10,7 +10,7 @@ Essa tela fara entrar nas proximas telas
 - [Image](https://api.flutter.dev/flutter/widgets/Image-class.html)
 - [AppBar](https://api.flutter.dev/flutter/material/AppBar-class.html)
 - [Text](https://api.flutter.dev/flutter/widgets/Text-class.html)
-
+- [ElevatedButton](https://api.flutter.dev/flutter/material/ElevatedButton-class.html)
 
 
 ### Tela De Biografia
