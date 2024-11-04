@@ -1,18 +1,5 @@
 import 'package:flutter/material.dart';
-
-void main() {
-  runApp(TetrisApp());
-}
-
-class TetrisApp extends StatelessWidget {
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: TetrisHomePage(),
-    );
-  }
-}
+import 'biografia_page.dart';
 
 class TetrisHomePage extends StatelessWidget {
   @override
@@ -33,13 +20,21 @@ class TetrisHomePage extends StatelessWidget {
               Text(
                 'Tetris',
                 style: TextStyle(
-                  fontFamily: 'PressStart2P', // Requer fonte retro
+                  fontFamily: 'PressStart2P',
                   fontSize: 24,
                   color: Colors.black,
                 ),
               ),
               SizedBox(height: 30),
-              MenuButton(title: 'Biografia'),
+              GestureDetector(
+                onTap: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => BiografiaPage()),
+                  );
+                },
+                child: MenuButton(title: 'Biografia'),
+              ),
               SizedBox(height: 20),
               MenuButton(title: 'Gameboy'),
               SizedBox(height: 20),
@@ -70,7 +65,7 @@ class MenuButton extends StatelessWidget {
       child: Text(
         title,
         style: TextStyle(
-          fontFamily: 'PressStart2P', // Requer fonte retro
+          fontFamily: 'PressStart2P',
           fontSize: 14,
           color: Colors.white,
         ),
